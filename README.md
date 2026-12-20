@@ -1,4 +1,4 @@
-# 46elks
+# 46elks AB
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,17 +68,19 @@
 
 **Areas:** CPaaS · SMS · MMS · Voice · Messaging · Phone Numbers · Communications · Sweden
 
-## 46elks on APIs.io
+## 46elks AB on APIs.io
 
-Everything profiled for 46elks is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/46elks/](https://apis.io/providers/46elks/)** — or go straight to one of the APIs or properties below.
+Everything profiled for 46elks AB is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/46elks/](https://apis.io/providers/46elks/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (7)
 
-- [46elks Calls API](https://apis.io/apis/46elks/46elks-calls-api/) — Make and receive programmable voice calls.
-- [46elks Media API](https://apis.io/apis/46elks/46elks-media-api/) — Access recordings and MMS images.
 - [46elks MMS API](https://apis.io/apis/46elks/46elks-mms-api/) — Send and receive picture messages.
 - [46elks Numbers API](https://apis.io/apis/46elks/46elks-numbers-api/) — Allocate and manage virtual phone numbers.
 - [46elks SMS API](https://apis.io/apis/46elks/46elks-sms-api/) — Send and receive text messages.
+- [46elks AB Account API](https://apis.io/apis/46elks/46elks-account-api/) — The Account API from 46elks AB, for account.
+- [46elks AB Calls API](https://apis.io/apis/46elks/46elks-calls-api/) — Make and receive programmable voice calls.
+- [46elks AB Media API](https://apis.io/apis/46elks/46elks-media-api/) — Access recordings and MMS images.
+- [46elks AB Sub Account API](https://apis.io/apis/46elks/46elks-sub-account-api/) — The Sub Account API from 46elks AB, for sub account.
 
 ### Published properties
 
@@ -88,7 +90,27 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [46elks Agentic Access](https://apis.io/agentic-access/46elks/46elks-agentic-access/)
+- [46elks AB Agentic Access](https://apis.io/agentic-access/46elks/46elks-agentic-access/)
+
+#### JSON Schema (9)
+
+The data models the API reads and writes.
+
+- [Mms](https://apis.io/schemas/46elks/46elks-mms/)
+- [MmsList](https://apis.io/schemas/46elks/46elks-mms-list/)
+- [MmsRequest](https://apis.io/schemas/46elks/46elks-mms-request/)
+- [Number](https://apis.io/schemas/46elks/46elks-number/)
+- [NumberList](https://apis.io/schemas/46elks/46elks-number-list/)
+- [NumberRequest](https://apis.io/schemas/46elks/46elks-number-request/)
+- [Sms](https://apis.io/schemas/46elks/46elks-sms/)
+- [SmsList](https://apis.io/schemas/46elks/46elks-sms-list/)
+- [SmsRequest](https://apis.io/schemas/46elks/46elks-sms-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [46Elks Context](https://apis.io/jsonld/46elks/46elks-context/)
 
 #### Collections (6)
 
@@ -101,36 +123,46 @@ Postman and Open Collection request collections.
 - [46elks Calls Numbers API](https://apis.io/collections/46elks/open-46elks-numbers-api/)
 - [46elks Calls SMS API](https://apis.io/collections/46elks/open-46elks-sms-api/)
 
+#### Overlays (5)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [46elks AB Calls Api Phrasing Overlay](https://apis.io/overlays/46elks/46elks-calls-api-phrasing-overlay/)
+- [46elks AB Media Api Phrasing Overlay](https://apis.io/overlays/46elks/46elks-media-api-phrasing-overlay/)
+- [46elks AB Mms Api Phrasing Overlay](https://apis.io/overlays/46elks/46elks-mms-api-phrasing-overlay/)
+- [46elks AB Numbers Api Phrasing Overlay](https://apis.io/overlays/46elks/46elks-numbers-api-phrasing-overlay/)
+- [46elks AB Sms Api Phrasing Overlay](https://apis.io/overlays/46elks/46elks-sms-api-phrasing-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
-- [46elks API Rules](https://apis.io/rules/46elks/46elks-rules/)
+- [46elks AB API Rules](https://apis.io/rules/46elks/46elks-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [46elks Authentication](https://apis.io/security/46elks/46elks-authentication/)
-- [46elks Domain Security](https://apis.io/security/46elks/46elks-domain-security/)
+- [46elks AB Authentication](https://apis.io/security/46elks/46elks-authentication/)
+- [46elks AB Domain Security](https://apis.io/security/46elks/46elks-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [46elks Plans Pricing](https://apis.io/plans/46elks/46elks-plans-pricing/)
+- [46elks AB Plans Pricing](https://apis.io/plans/46elks/46elks-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [46elks Rate Limits](https://apis.io/rate-limits/46elks/46elks-rate-limits/)
+- [46elks AB Rate Limits](https://apis.io/rate-limits/46elks/46elks-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [46elks Finops](https://apis.io/finops/46elks/46elks-finops/)
+- [46elks AB Finops](https://apis.io/finops/46elks/46elks-finops/)
 
 ## Where to find this API
 
@@ -138,23 +170,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://46elks.com/)
 - [Documentation](https://46elks.com/docs)
+- [Getting started](https://github.com/46elks/46elks-getting-started)
+- [API reference](https://46elks.com/docs/api-specification)
+- [Pricing](https://46elks.com/pricing)
+- [Support](https://46elks.com/help)
 - [Blog](https://46elks.com/blog)
+- [Terms of service](https://46elks.com/terms)
+- [Privacy policy](https://46elks.com/privacy-policy)
 - [GitHub](https://github.com/46elks)
 
 ## API Evangelist rating
 
-**Kin Score 26.4** — thin · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 27.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 46.7 |
+| Contract quality | 51.6 |
 | Contract governance | 13.6 |
 | Operational transparency | 11.9 |
 | Developer ergonomics | 32.1 |
 | Access clarity | 4.3 |
 
-**Agent readiness 21.3** — agent-aware
+**Agent readiness 23.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -165,7 +203,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -183,6 +221,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 5.0** — Telecommunications
 
@@ -192,7 +231,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for 46elks: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for 46elks AB: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
